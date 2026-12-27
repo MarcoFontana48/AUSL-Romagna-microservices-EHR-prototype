@@ -105,7 +105,7 @@ jobs:
             type=sha,prefix=${{ github.ref_name }}-,suffix=-${{ matrix.service.suffix }}
 
       - name: Build and push ${{ matrix.service.name }}
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           file: ${{ matrix.service.dockerfile }}
